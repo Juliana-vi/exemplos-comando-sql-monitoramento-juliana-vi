@@ -1,0 +1,1 @@
+# exemplos-comando-sql-monitoramento-juliana-vi
